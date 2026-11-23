@@ -40,7 +40,7 @@ window.KONT = (function () {
     { id: 'studywell', type: 'app', color: '#2b2f66', play: 'com.kont.studywell',
       name: { en: 'Studywell: Exam Countdown', tr: 'Studywell: Sınav Geri Sayımı' },
       short: { en: 'Exam countdown, focus timer and an owl that grows as you study.', tr: 'Sınav geri sayımı, odak sayacı ve çalıştıkça büyüyen baykuş.' } },
-    { id: 'videocompressor', type: 'app', color: '#5a2ea6', play: null,
+    { id: 'videocompressor', type: 'app', color: '#5a2ea6', play: 'com.kont.videocompressor',
       name: { en: 'Video Compressor: Shrink Video', tr: 'Video Küçültücü: Boyut Küçült' },
       short: { en: 'Fit videos under any MB limit and free up space.', tr: 'Videoyu MB sınırına sığdır, telefonda yer aç.' } },
     { id: 'sleepsounds', type: 'app', color: '#1d2547', play: null,

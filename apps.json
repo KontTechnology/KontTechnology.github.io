@@ -531,6 +531,45 @@
    }
   },
   {
+   "id": "videocompressor",
+   "pkg": "com.kont.videocompressor",
+   "type": "app",
+   "color": "#5a2ea6",
+   "icon": "img/videocompressor.webp",
+   "title": {
+    "en": "Video Compressor: Shrink Video",
+    "tr": "Video Küçültücü: Boyut Küçült",
+    "de": "Video-Kompressor: verkleinern",
+    "es": "Compresor de vídeo: reducir",
+    "fr": "Compresseur vidéo : réduire",
+    "id": "Kompres Video: Perkecil Video",
+    "it": "Compressore video: riduci",
+    "ja": "動画圧縮：サイズを小さく",
+    "ko": "동영상 압축: 용량 줄이기",
+    "nl": "Videocompressor: verkleinen",
+    "pl": "Kompresor wideo: zmniejsz",
+    "pt": "Compressor de vídeo: reduzir",
+    "ru": "Сжатие видео: уменьшить размер",
+    "zh": "视频压缩：缩小视频体积"
+   },
+   "short": {
+    "en": "Fit videos under any MB limit and free up phone storage. Offline, no uploads.",
+    "tr": "Videoyu MB sınırının altına sığdır, telefonda yer aç. İnternetsiz, yükleme yok.",
+    "de": "Videos unter jedes MB-Limit bringen, Speicher freigeben. Offline, ohne Upload.",
+    "es": "Ajusta vídeos a cualquier límite de MB y libera espacio. Sin subir nada.",
+    "fr": "Réduisez vos vidéos sous toute limite de Mo et libérez de l'espace. Hors ligne.",
+    "id": "Muatkan video di bawah batas MB dan kosongkan memori. Offline, tanpa unggah.",
+    "it": "Video sotto ogni limite di MB e più spazio libero. Offline, senza caricamenti.",
+    "ja": "動画を指定MB以下に収め、スマホの空き容量を増やす。オフライン・アップロードなし。",
+    "ko": "동영상을 원하는 MB 이하로 줄이고 저장 공간 확보. 오프라인, 업로드 없음.",
+    "nl": "Video's onder elke MB-limiet en ruimte vrijmaken. Offline, zonder uploads.",
+    "pl": "Zmieść wideo w dowolnym limicie MB i zwolnij miejsce. Offline, bez wysyłania.",
+    "pt": "Vídeos abaixo de qualquer limite de MB e mais espaço livre. Offline, sem upload.",
+    "ru": "Уложите видео в любой лимит МБ и освободите память. Офлайн, без загрузки.",
+    "zh": "把视频压到指定 MB 以内，释放手机空间。离线处理，不上传。"
+   }
+  },
+  {
    "id": "hushbrook",
    "pkg": "com.kont.hushbrook",
    "type": "game",
