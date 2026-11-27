@@ -570,6 +570,45 @@
    }
   },
   {
+   "id": "sleepsounds",
+   "pkg": "com.kont.sleepsounds",
+   "type": "app",
+   "color": "#1d2547",
+   "icon": "img/sleepsounds.webp",
+   "title": {
+    "en": "Sleep Sounds: Baby White Noise",
+    "tr": "Uyku Sesleri: Bebek, Ninni",
+    "de": "Schlafgeräusche: Baby-Rauschen",
+    "es": "Sonidos para dormir bebés",
+    "fr": "Sons pour dormir : bébé",
+    "id": "Suara Tidur: White Noise Bayi",
+    "it": "Suoni per dormire neonati",
+    "ja": "睡眠サウンド：赤ちゃん寝かしつけ・ホワイトノイズ",
+    "ko": "수면 사운드: 아기 백색소음·자장가",
+    "nl": "Slaapgeluiden: witte ruis baby",
+    "pl": "Dźwięki do snu dla dziecka",
+    "pt": "Sons para dormir: bebê",
+    "ru": "Звуки для сна малыша",
+    "zh": "睡眠音：宝宝白噪音·摇篮曲"
+   },
+   "short": {
+    "en": "White noise, lullabies & cry detection for your baby. 61 sounds, works offline.",
+    "tr": "Bebek için beyaz gürültü, ninni ve ağlama algılama. 61 ses, internetsiz çalışır.",
+    "de": "Weißes Rauschen, Schlaflieder und Weinerkennung fürs Baby. 61 Klänge, offline.",
+    "es": "Ruido blanco, nanas y detección de llanto para bebés. 61 sonidos, sin internet.",
+    "fr": "Bruit blanc, berceuses et détection des pleurs pour bébé. 61 sons, hors ligne.",
+    "id": "White noise, lagu pengantar tidur, dan deteksi tangisan bayi. 61 suara, offline.",
+    "it": "Rumore bianco, ninne nanne e rilevamento pianto per neonati. 61 suoni, offline.",
+    "ja": "赤ちゃんの寝かしつけに。ホワイトノイズ、子守唄、泣き声検知。61種の音、オフラインOK。",
+    "ko": "아기를 위한 백색소음, 자장가, 울음 감지. 61가지 소리, 인터넷 없이도 재생돼요.",
+    "nl": "Witte ruis, slaapliedjes en huildetectie voor je baby. 61 geluiden, offline.",
+    "pl": "Biały szum, kołysanki i wykrywanie płaczu dziecka. 61 dźwięków, bez internetu.",
+    "pt": "Ruído branco, cantigas de ninar e detecção de choro do bebê. 61 sons, offline.",
+    "ru": "Белый шум, колыбельные и распознавание плача для малыша. 61 звук, без интернета.",
+    "zh": "为宝宝准备的白噪音、摇篮曲和哭声检测。61 种声音，无需联网。"
+   }
+  },
+  {
    "id": "hushbrook",
    "pkg": "com.kont.hushbrook",
    "type": "game",

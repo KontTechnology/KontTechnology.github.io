@@ -43,7 +43,7 @@ window.KONT = (function () {
     { id: 'videocompressor', type: 'app', color: '#5a2ea6', play: 'com.kont.videocompressor',
       name: { en: 'Video Compressor: Shrink Video', tr: 'Video Küçültücü: Boyut Küçült' },
       short: { en: 'Fit videos under any MB limit and free up space.', tr: 'Videoyu MB sınırına sığdır, telefonda yer aç.' } },
-    { id: 'sleepsounds', type: 'app', color: '#1d2547', play: null,
+    { id: 'sleepsounds', type: 'app', color: '#1d2547', play: 'com.kont.sleepsounds',
       name: { en: 'Sleep Sounds: Baby White Noise', tr: 'Uyku Sesleri: Bebek, Ninni' },
       short: { en: 'Lullabies, white noise and cry detection for calm nights.', tr: 'Ninniler, beyaz gürültü ve ağlama algılama ile sakin geceler.' } },
     { id: 'hushbrook', type: 'game', color: '#2e8a6e', play: 'com.kont.hushbrook',
